@@ -1,0 +1,2 @@
+# Archivos y carpetas que DVC debe ignorar.
+.venv/
