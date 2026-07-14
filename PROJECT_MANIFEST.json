@@ -1,0 +1,34 @@
+{
+  "current_branch": "main",
+  "current_dataset": "datos-v3",
+  "available_tags": [
+    "datos-v1",
+    "datos-v2",
+    "datos-v3"
+  ],
+  "audit_metric": {
+    "name": "accuracy",
+    "reported_value": 0.79,
+    "date": "2026-07-10"
+  },
+  "dataset_metrics_for_validation": {
+    "v1": {
+      "dataset_rows": 400,
+      "accuracy": 0.79,
+      "f1_score": 0.5116,
+      "roc_auc": 0.8072
+    },
+    "v2": {
+      "dataset_rows": 440,
+      "accuracy": 0.7727,
+      "f1_score": 0.4444,
+      "roc_auc": 0.715
+    },
+    "v3": {
+      "dataset_rows": 480,
+      "accuracy": 0.725,
+      "f1_score": 0.4762,
+      "roc_auc": 0.764
+    }
+  }
+}
